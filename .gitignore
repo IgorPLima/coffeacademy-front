@@ -10,6 +10,7 @@
 /node_modules
 npm-debug.log
 yarn-error.log
+pnpm-lock.yaml
 
 # IDEs and editors
 .idea/
@@ -40,3 +41,7 @@ testem.log
 # System files
 .DS_Store
 Thumbs.db
+
+#environments 
+/src/environments/environment.ts
+/src/environments/environment.prod.ts

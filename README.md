@@ -1,27 +1,124 @@
-# CoffeeacademyFront
+# ☕ CoffeeAcademy Front
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 14.2.7.
+O **CoffeeAcademy Front** é uma plataforma desenvolvida em **Angular**
+com o objetivo de simular e modernizar o sistema acadêmico utilizado
+pelos alunos do **IFCE**.\
+A proposta é oferecer uma experiência muito mais:
 
-## Development server
+-   🎨 Atrativa visualmente\
+-   ⚡ Rápida e intuitiva\
+-   📱 Responsiva\
+-   🔍 Com fluxos simplificados\
+-   📚 Focada na rotina acadêmica real do aluno
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+Este projeto reimagina a interface e a experiência do sistema acadêmico
+tradicional, trazendo navegação mais fluida e padrões modernos de UI/UX.
 
-## Code scaffolding
+## 🚀 Tecnologias Utilizadas
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+-   **Angular 18+**
+-   **TypeScript**
+-   **SCSS (Sass)**
+-   **RxJS**
+-   **Arquitetura modular**
+-   **Angular CLI**
 
-## Build
+## 🔗 Navegação do Projeto (Sem Backend)
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+Atualmente, o projeto ainda **não possui backend integrado**, então
+todas as páginas funcionam com **dados mockados** e podem ser acessadas
+diretamente via rota.
 
-## Running unit tests
+### ▶️ Rotas Públicas
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+  Página / Perfil                    Rota
+  ---------------------------------- ---------------------------
+  Splash Screen                      `/`
+  Login --- Aluno                    `/aluno`
+  Login --- Professor                `/professor`
+  Login --- Pais de Aluno            `/pais-de-aluno`
+  Login --- Egresso                  `/egresso`
+  Login --- Coordenador              `/coordenador`
+  Login --- Coordenador de Estágio   `/coordenador-de-estagio`
+  Login --- Gestor                   `/gestor`
 
-## Running end-to-end tests
+### ▶️ Rotas Pós-Login (mock)
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+  Página              Rota
+  ------------------- -------------------
+  Home do Aluno       `/home`
+  Home do Professor   `/home-professor`
+  Home do Gestor      `/home-gestor`
 
-## Further help
+### ▶️ Funcionalidades Internas (mock)
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+  Página                     Rota
+  -------------------------- -------------------------
+  Vagas de Emprego           `/vagas-de-emprego`
+  Calendário Acadêmico       `/calendario-academico`
+  Horário                    `/horario`
+  Boletim                    `/boletim`
+  Meus Diários (Professor)   `/meus-diarios`
+  Minhas Orientações         `/minhas-orientacoes`
+  Sobre                      `/sobre`
+  Cadastro de Aluno          `/cadastro-aluno`
+  Editar Perfil              `/editar-perfil`
+  Turmas                     `/turmas`
+
+## 🧪 Como Testar as Rotas
+
+1.  Execute o projeto:
+
+    ``` bash
+    ng serve
+    ```
+
+2.  Acesse no navegador:
+
+        http://localhost:4200/aluno
+        http://localhost:4200/home
+        http://localhost:4200/horario
+        http://localhost:4200/vagas-de-emprego
+        http://localhost:4200/turmas
+
+Como o projeto ainda não possui backend:
+
+-   A autenticação não é real\
+-   Nenhum dado é persistido\
+-   Tudo é carregado via simulações (mock)
+
+## 🔧 Desenvolvimento
+
+### Servidor de desenvolvimento
+
+``` bash
+ng serve
+```
+
+### Gerar componentes
+
+``` bash
+ng generate component component-name
+```
+
+### Build
+
+``` bash
+ng build
+```
+
+## 👥 Autores
+
+Projeto desenvolvido por:
+
+-   **Igor Pereira de Lima**\
+    🔗 [LinkedIn](https://www.linkedin.com/in/igor-pereira-lima/)
+
+-   **Leticia Barbosa**\
+    🔗 [LinkedIn](https://www.linkedin.com/in/leticia-pbs/)
+
+-   **Iuri Jordan**\
+    🔗 [LinkedIn](https://www.linkedin.com/in/iuri-jordan-11547618b/)
+
+-   **John Alef**\
+    🔗 [LinkedIn](https://www.linkedin.com/in/jonhalefy/)
